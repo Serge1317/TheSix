@@ -1,3 +1,31 @@
 <resources>
     <string name="app_name">TheSix</string>
+    <string name="theTitle">THE SIX</string>
+    <string name="push_ups">Отжимания</string>
+    <string name="pull_ups">Подтягивания</string>
+    <string name="leg_lifts">Подъемы ног</string>
+    <string name="bridges">Мост</string>
+    <string name="handstands">Стойка на руках</string>
+    <string name="squats">Приседания</string>
+
+    <string name="push_ups_level">ОТЖИМАНИЯ (текущий) </string>
+    <string name="pull_ups_level">ПОДТЯГИВАНИЯ (текущий) </string>
+    <string name="leg_lifts_level">ПОДЪЕМЫ НОГ (текущий) </string>
+    <string name="bridges_level">МОСТ (текущий) </string>
+    <string name="handstands_level">СТОЙКА НА РУКАХ (текущий) </string>
+    <string name="squats_level">ПРИСЕДАНИЯ (текущий) </string>
+
+    <string name="level1">Уровень 1</string>
+    <string name="level2">Уровень 2</string>
+    <string name="level3">Уровень 3</string>
+    <string name="level4">Уровень 41</string>
+    <string name="level5">Уровень 5</string>
+    <string name="level6">Уровень 6</string>
+    <string name="level7">Уровень 7</string>
+    <string name="level8">Уровень 8</string>
+    <string name="level9">Уровень 9</string>
+    <string name="level10">Уровень 10</string>
+
+    <string name="current_level">Текущий уровень</string>
+
 </resources>
