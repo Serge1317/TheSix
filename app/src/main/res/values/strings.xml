@@ -27,5 +27,6 @@
     <string name="level10">Уровень 10</string>
 
     <string name="current_level">Текущий уровень</string>
+    <string name="saved">Сохранено</string>
 
 </resources>

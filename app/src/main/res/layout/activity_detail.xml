@@ -16,7 +16,7 @@
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toBottomOf="@+id/toolbar_detail_activity"
-        app:srcCompat="@drawable/push_up5" />
+        app:srcCompat="@drawable/empty" />
 
     <include
         android:id="@+id/toolbar_detail_activity"
