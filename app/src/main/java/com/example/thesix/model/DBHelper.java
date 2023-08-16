@@ -1,10 +1,12 @@
-package com.example.thesix;
+package com.example.thesix.model;
 
 import android.database.sqlite.SQLiteOpenHelper;
 import android.database.sqlite.SQLiteDatabase;
 import android.content.Context;
 import android.content.ContentValues;
 import android.widget.Toast;
+
+import com.example.thesix.R;
 
 public class DBHelper extends SQLiteOpenHelper{
         private static final String DB_NAME = "the6.db";
@@ -23,7 +25,6 @@ public class DBHelper extends SQLiteOpenHelper{
     }
     public void insert(SQLiteDatabase db, String table, String levels, int imgId){
         ContentValues values = new ContentValues();
-        //values.put("CURRENT_LEVEL", current_level);
         values.put("LEVELS", levels);
         values.put("IMG_ID", imgId);
         switch(table) {

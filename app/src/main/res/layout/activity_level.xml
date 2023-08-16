@@ -6,7 +6,7 @@
     android:layout_height="match_parent"
     android:background="@color/grey"
     android:orientation="vertical"
-    tools:context=".LevelActivity">
+    tools:context=".view.MainActivity$LevelActivity">
 
     <include
         android:id="@+id/toolbar_level_activity"

@@ -11,15 +11,15 @@
         android:supportsRtl="true"
         android:theme="@style/Theme.AppBook">
         <activity
-            android:name=".DetailActivity"
-            android:parentActivityName=".LevelActivity"
+            android:name=".view.DetailActivity"
+            android:parentActivityName=".view.LevelActivity"
             android:exported="false" />
         <activity
-            android:name=".LevelActivity"
+            android:name=".view.LevelActivity"
             android:exported="false"
-            android:parentActivityName=".MainActivity" />
+            android:parentActivityName=".view.MainActivity" />
         <activity
-            android:name=".MainActivity"
+            android:name=".view.MainActivity"
             android:exported="true">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
