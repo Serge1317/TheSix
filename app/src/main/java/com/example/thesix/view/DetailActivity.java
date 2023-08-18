@@ -18,24 +18,20 @@ import com.example.thesix.presenter.DetailPresenter;
 import com.example.thesix.R;
 
 public class DetailActivity extends AppCompatActivity implements IDetailView {
+
     public static final String DETAIL_ID = "detail_id";
-   // private SQLiteDatabase db;
-    //private Cursor cursor;
     private int categoryId, imgId;
-           //dbImage, dbCurrentLevel;
-    //private String table;
     private CheckBox checkBox;
-   //private App app;
     private int[] variantArray;
     private ImageView imageView;
+
     private DetailPresenter presenter = new DetailPresenter(this);
+
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
         setContentView(R.layout.activity_detail);
 
-        //app = App.getInstance();
-        //db = app.getDb(0);
         presenter.onCreate();
 
         imageView = findViewById(R.id.imageView);
@@ -50,7 +46,6 @@ public class DetailActivity extends AppCompatActivity implements IDetailView {
         actionBar.setDisplayHomeAsUpEnabled(true);
         // выбранный вариант
         variantArray = (int[]) this.getIntent().getExtras().get(DETAIL_ID);
-        //System.out.println(Arrays.toString(variantArray) + " ===== variantArray (DetailActivity"); // [5, 7] "стойка на руках и уровень - 7)
         categoryId = variantArray[0];
         imgId = variantArray[1];
         initData();
@@ -82,8 +77,6 @@ public class DetailActivity extends AppCompatActivity implements IDetailView {
 
     // получаем выбранную категорию упражнения, и уровень
     private void initData(){
-
-        System.out.println("imgId detaillevel **********" + imgId);
         presenter.setData(categoryId, imgId);
     }
 
@@ -91,7 +84,6 @@ public class DetailActivity extends AppCompatActivity implements IDetailView {
         checkBox.setOnCheckedChangeListener(new CompoundButton.OnCheckedChangeListener() {
             @Override
             public void onCheckedChanged(CompoundButton buttonView, boolean isChecked) {
-                //app.updateCurrentLevel(table, dbImage, isChecked);
                 presenter.updateLevel(categoryId, imgId, isChecked);
             }
         });
@@ -100,8 +92,7 @@ public class DetailActivity extends AppCompatActivity implements IDetailView {
 @Override public void onDestroy(){
         super.onDestroy();
         presenter.onStop();
-//        cursor.close();
-//        app.closeDb();
+
 }
     // делаем поведение кнопки в actionBar как кнопки "назад"
     @Override

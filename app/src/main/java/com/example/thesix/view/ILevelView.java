@@ -3,8 +3,6 @@ package com.example.thesix.view;
 import android.view.View;
 
 public interface ILevelView {
-    //void initData();
-
     /**
      *
      * @param view the view  represents the current level;

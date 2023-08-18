@@ -17,8 +17,6 @@ import java.util.ArrayList;
 
 public class MainActivity extends AppCompatActivity implements IMainView {
 
-    //private SQLiteDatabase db;
-    private Cursor cursor;
     private TextView pushUpText, pullUpText, legLiftText, squatText, bridgeText, handstandText;
     private ArrayList<TextView> textViews;
     private MainPresenter presenter = new MainPresenter(this);
@@ -30,8 +28,6 @@ public class MainActivity extends AppCompatActivity implements IMainView {
         Toolbar toolbar = findViewById(R.id.toolbar_main_vertical);
         this.setSupportActionBar(toolbar);
 
-
-        //db = App.getInstance().getDb(0);
         initFields();
         setData();
     }
@@ -100,8 +96,5 @@ public class MainActivity extends AppCompatActivity implements IMainView {
     public void onDestroy() {
         super.onDestroy();
         presenter.onDestroy();
-//        if(cursor != null)
-//            cursor.close();
-//        db.close();
     }
 }
